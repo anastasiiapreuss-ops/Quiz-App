@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(77 55 111) !important;
+}
+
+.container{
+    background-color: rgb(77 55 111) !important;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qiuz-card{
+    width: 30rem;
+}
+.question-footer{
+    border-top: 1px solid rgba(0, 0, 0, 0.436);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+}
+.card{
+    padding: 20px; 
+    margin: 10px; 
+}
+.card-body{
+    padding: 0px !important;
+}
+.quiz-answer-card:hover{
+    cursor: pointer;
+    background-color: rgba(213, 187, 243, 0.31);
+}
