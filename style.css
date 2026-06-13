@@ -11,7 +11,7 @@ body{
 }
 
 .qiuz-card{
-    width: 30rem;
+    width: 40rem;
 }
 .question-footer{
     border-top: 1px solid rgba(0, 0, 0, 0.436);
@@ -20,14 +20,34 @@ body{
     align-items: center;
     padding-top: 12px;
 }
-.card{
+ .card{
     padding: 20px; 
     margin: 10px; 
-}
+    
+} 
 .card-body{
     padding: 0px !important;
-}
+} 
 .quiz-answer-card:hover{
     cursor: pointer;
     background-color: rgba(213, 187, 243, 0.31);
+}
+.bg-success, .bg-danger {
+    color: aliceblue !important;
+}
+.width-100 {
+    width: 100%;
+}
+.text-center{
+    text-align: center;
+}
+.final-headline{
+    font-size: 32px;
+    margin: 20px
+}
+
+.button-row{
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
 }
